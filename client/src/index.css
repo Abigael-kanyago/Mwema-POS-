@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --mwema-green-dark: #0d2e1c;
+    --mwema-green-primary: #165b37;
+    --mwema-green-hover: #124c2e;
+    --mwema-gold: #f3a818;
+    --mwema-gold-hover: #d9910d;
+    --mwema-orange: #e26d20;
+    --mwema-bg: #f8faf7;
+  }
+
+  body {
+    background-color: var(--mwema-bg);
+    color: #0f172a;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  }
+}
+
+/* Custom MWEMA Branding utility colors */
+.bg-mwema-dark {
+  background-color: #0d2e1c;
+}
+.bg-mwema-green {
+  background-color: #165b37;
+}
+.bg-mwema-green:hover {
+  background-color: #124c2e;
+}
+.text-mwema-green {
+  color: #165b37;
+}
+.border-mwema-green {
+  border-color: #165b37;
+}
+
+.bg-mwema-gold {
+  background-color: #f3a818;
+}
+.bg-mwema-gold:hover {
+  background-color: #d9910d;
+}
+.text-mwema-gold {
+  color: #f3a818;
+}
+.border-mwema-gold {
+  border-color: #f3a818;
+}
+
+.bg-mwema-orange {
+  background-color: #e26d20;
+}
+.text-mwema-orange {
+  color: #e26d20;
+}
+
+/* Print styling for POS receipts and financial reports */
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .printable-receipt {
+    width: 80mm !important;
+    max-width: 100% !important;
+    margin: 0 auto !important;
+    padding: 10px !important;
+    font-size: 12px !important;
+  }
+
+  .printable-report {
+    width: 100% !important;
+    padding: 20px !important;
+  }
+}

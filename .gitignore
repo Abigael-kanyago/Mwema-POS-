@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+client/node_modules/
+
+# Build outputs
+dist/
+client/dist/
+dist-ssr/
+
+# Local SQLite database & WAL files (auto-created by server/db.js)
+*.db
+*.db-shm
+*.db-wal
+
+# Environment & Logs
+.env
+.env.*
+*.local
+logs/
+*.log
+npm-debug.log*
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
